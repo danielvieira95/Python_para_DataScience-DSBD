@@ -27,3 +27,4 @@ fig.update_layout(
 # atualiza os traços do grafico
 fig.update_traces(textfont_size=30)
 fig.show()
+
